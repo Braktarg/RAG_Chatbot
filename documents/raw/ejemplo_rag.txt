@@ -1,0 +1,31 @@
+# Documento de Ejemplo - RAG Chatbot
+
+Este es un documento de ejemplo para el sistema RAG Chatbot.
+
+## Introducción
+
+El sistema RAG (Retrieval-Augmented Generation) combina recuperación de información con generación de texto para crear chatbots inteligentes.
+
+## Características Principales
+
+### 1. Recuperación de Información
+- Búsqueda semántica usando embeddings
+- Vector stores para almacenamiento eficiente
+- Recuperación de contexto relevante
+
+### 2. Generación de Respuestas
+- Modelos de lenguaje grandes (LLMs)
+- Inyección de contexto recuperado
+- Respuestas precisas y contextualizadas
+
+## Uso
+
+Para usar este sistema:
+1. Carga tus documentos en documents/raw/
+2. Genera embeddings
+3. Crea el vector store
+4. Haz preguntas y recibe respuestas basadas en tus documentos
+
+## Notas
+
+Este es solo un ejemplo. Reemplaza estos documentos con tus propios textos, PDFs o documentos de conocimiento.

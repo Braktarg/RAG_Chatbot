@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Modelos y datos grandes (no subir modelos entrenados ni datasets grandes)
+models/saved_models/*.pkl
+models/saved_models/*.h5
+models/saved_models/*.index
+models/saved_models/*.pkl
+models/explanations/*.npy
+models/explanations/*.pkl
+
+# Datos procesados grandes
+data/processed/*.csv
+data/processed/*.pkl
+data/processed/*.npy
+data/embeddings/*.pkl
+data/captured/*.csv
+
+# Datos raw grandes (mantener estructura pero no archivos grandes)
+data/raw/**/*.csv
+data/raw/**/*.txt
+data/raw/**/*.feat
+!data/raw/.gitkeep
+
+# Documentos procesados
+documents/processed/*.pkl
+
+# Archivos de entorno
+.env
+*.env
+env_example.txt
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Archivos de resultados grandes
+*.zip
+*.tar.gz
+
+# Mantener estructura de directorios vacíos
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/saved_models/.gitkeep
+!models/explanations/.gitkeep
+
